@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAVASCRIPT Practice Page</title>
+    <link rel="stylesheet" href="./fonts/fontawesome-free-7.3.1-web/css/all.min.css" media="all">
+    <link rel="stylesheet" href="billingsystem.css" media="all">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="head-info">
+                <p>MI</p>
+            </div>
+            <div class="head-info">
+                <h1>MI PROVISION STORE</h1>
+                <p>Shop | Bill | Smile</p>
+            </div>
+            <div class="head-info">                                                                                     
+                <p>Good Things Always</p>
+            </div>
+            <div class="head-info">
+                <p><i class="fa-solid fa-bag-shopping"></i></p>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="input-box">
+                <div class="input-heading">
+                    <div class="left">
+                       <i class="fa-solid fa-cart-shopping"></i> 
+                    </div>
+                    <div class="right">
+                        <h2>CREATE YOUR BILL</h2>
+                        <p>Enter Your Shopping Details Below</p>
+                    </div>
+                </div>
+                <div class="input-body">
+                    <div class="form-control">
+                        <label for="customer">Customer Name</label>
+                        <input type="text" id="name" placeholder="Enter customer's name:">
+                    </div>
+                    <div class="form-control">
+                        <div class="right">
+                            <label for="customer">Payment Method</label>
+                            <input type="text" id="payment" placeholder="Enter mode of payment:">
+                        </div>
+                        <div class="left">
+                            <label for="customer">Contact Number</label>
+                            <input type="text" id="phno" placeholder="Enter customer's Contact Number:">
+                        </div>
+                    </div>
+                    <div class="form-control">
+                        <label for="item">Item Name</label>
+                        <input type="text" id="item" placeholder="What are you buying?">
+                    </div>
+                    <div class="form-control">
+                        <div>
+                            <label for="quantity">Quantity</label>
+                            <p><span id="decrease-btn"><i class="fa-solid fa-minus"></i></span><input id="quantity" type="number" id="quantity" min="1" placeholder="01"><span id="increase-btn"><i class="fa-solid fa-plus"></i></span></p>
+                        </div>
+                        <div>
+                            <label for="price">Price (₹ each)</label>
+                            <input type="number" id="price" min="0"  placeholder="0">
+                        </div>
+                    </div>
+                    <div class="form-control">
+                        <button class="add-btn" type="button" id="add-cart-btn"></button">
+                            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                        </button>
+                        <button class="add-btn" type="button" id="view-cart-btn"></button">
+                            View Cart
+                        </button>
+                    </div>
+                    <div class="form-control">
+                        <button class="generate-btn" id="generate-btn" type="button">
+                            <i class="fa-solid fa-receipt"></i> Generate Bill
+                        </button>
+                    </div>
+                    
+                </div>
+                <div class="input-foot">
+                    <p class="input-footer">Thank you for shopping with MI Provision Shop!</p>
+                </div>
+            </div>
+
+
+
+
+            <div class="bill-box">
+                <div class="bill" id="receipt-section">
+                </div>
+                <div class="cart" id="cart">
+                    <div class="cart-head">
+                        <h1>Your Cart</h1>
+                    </div>
+                    <div class="cart-body" id="cart-items-container">
+                        
+
+                        <!-- <table border="1" cellpadding="10" cellspacing="10" id="cart-table">
+                            <thead>
+                                <tr>
+                                    <th>S.No</th>
+                                    <th>Item</th>
+                                    <th>Qty</th>
+                                    <th>Price</th>
+                                    <th>Total</th>
+                                </tr>
+                            </thead>
+                            <tbody id="cart-body-rows">
+
+                            </tbody>
+                        </table> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+
+<script src="billingsystem.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,463 @@
+@import url('https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&family=Lavishly+Yours&family=Mea+Culpa&family=Petit+Formal+Script&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+    margin:0;
+    height:100vh;
+    background-color: #F8F5ED;
+}
+
+header{
+    width: 100%;
+    height:90px;
+    background-color:#7d8d79;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+header .container{
+    width:95%;
+    height: 85%;
+    background-color: #EFE9DC;
+    border-radius: 100px ;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+}
+
+header .container .head-info{
+    flex: 1;
+    height: 80%;
+    /* background-color: pink; */
+}
+header .container .head-info:nth-child(1){
+    display: flex;
+    /* justify-content: ; */
+    align-items: center;
+}
+header .container .head-info:nth-child(1) p{
+    margin-left: 20px;
+    width: 60px;
+    height: 60px;
+    font-size: 2em;
+    border:2px solid #C5A46D;
+    background-color: #303832;
+    border-radius: 40px;
+    color: #C5A46D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header .container .head-info:nth-child(2){
+    flex: 8;
+    height: 80%;
+    margin-left: 0;
+    /* background-color: pink; */
+    border-left: 2px solid #C5A46D ;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap:2px;
+}
+header .container .head-info:nth-child(2) h1{
+    margin: 0;
+    margin-left: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2.3em;
+    color: #303832;
+}
+
+header .container .head-info:nth-child(2) p{
+    margin: 0;
+    margin-left: 10px;
+    font-size: 1.1em;
+    color: #C5A46D;
+}
+
+header .container .head-info:nth-child(2) p i{
+    font-size: 0.1em;
+}
+
+header .container .head-info:nth-child(3){
+    flex: 3;
+}
+header .container .head-info:nth-child(3) p{
+    color: #C5A46D;
+    text-align: center;
+    font-size: 2em;
+    margin-top: 0px;
+    font-family: "Lavishly Yours", cursive;
+}
+header .container .head-info:nth-child(4){
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header .container .head-info:nth-child(4) p{
+    width:45px;
+    height: 45px;
+    border-radius: 25px;
+    background-color: #303832;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header .container .head-info:nth-child(4) p i{
+    color: white;
+    font-size: 1.5em;
+}
+
+main{
+    width: 100%;
+    height:85vh;
+    background-color:#7d8d79;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* z-index: 2; */
+}
+
+main .container{
+    width:95%;
+    height:90%;
+    /* background-color: paleturquoise; */
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+main .container .input-box{
+    flex: 1;
+    height: 100%;
+    background-color: beige;
+    border-radius: 40px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+main .container .input-box .input-heading{
+    width: 100%;
+    height: 65px;
+    background-color:#303832;
+    display: flex;
+    justify-content: center;
+}
+
+main .container .input-box .input-heading .left{
+    width: 60px;
+    height: 100%;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: whitesmoke; */
+}
+main .container .input-box .input-heading .left i{
+    color: #EFE9DC;
+    font-size: 2em;
+}
+main .container .input-box .input-heading .right{
+    flex: 7;
+    height: 100%;
+}
+
+main .container .input-box .input-heading .right{
+    flex: 3;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+}
+
+main .container .input-box .input-heading .right h2{
+    margin: 0;
+    color: #EFE9DC;
+}
+
+main .container .input-box .input-heading .right p{
+    margin: 0;
+    color: #EFE9DC;
+}
+
+main .container .input-box .input-body{
+    width: 100%;
+    /* background-color: cadetblue; */
+    height: 81%;
+    display: flex;
+    justify-content: center;
+    gap:10px;
+    align-items: center;
+    flex-direction: column;
+}
+
+main .container .input-box .input-body .form-control{
+    width: 85%;
+    height: auto;
+    /* margin-left: 25px; */
+    /* background-color: coral; */
+    display: flex;
+    flex-direction: column;
+}
+main .container .input-box .input-body .form-control label{
+    font-size: 1.1em;
+}
+
+main .container .input-box .input-body .form-control input{
+    padding: 7px;
+    border-radius: 10px;
+    border: 1px solid #C5A46D ;
+    margin-top: 3px;
+}
+
+main .container .input-box .input-body .form-control:nth-child(2){
+    display: flex;
+    flex-direction: row;
+    gap:15px;
+}
+
+main .container .input-box .input-body .form-control .right,
+main .container .input-box .input-body .form-control .left{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+
+main .container .input-box .input-body .form-control:nth-child(4){
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+}
+
+main .container .input-box .input-body .form-control:nth-child(4) div{
+    flex: 1;
+    /* background-color: pink; */
+}
+
+main .container .input-box .input-body .form-control:nth-child(4) div:nth-child(1) p{
+    margin: 0;
+    margin-top: 3px;
+    width:70%;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: start;
+    gap:3px;
+}
+main .container .input-box .input-body .form-control:nth-child(4) div:nth-child(1) p span:nth-child(1),
+main .container .input-box .input-body .form-control:nth-child(4) div:nth-child(1) p span:nth-child(3){
+    width:30px;
+    height: 30px;
+    border-radius: 8px;
+    background-color: beige;
+    border: 1px solid #C5A46D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main .container .input-box .input-body .form-control:nth-child(4) div:nth-child(1) p input{
+    background-color: azure;
+    width: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main .container .input-box .input-body .form-control:nth-child(4) div:nth-child(2)  input{
+    margin-top: 3px;
+}
+
+main .container .input-box .input-body .form-control:nth-child(5){
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10px;
+}
+main .container .input-box .input-body .form-control:nth-child(5) button{
+    width: 150px;
+    padding: 7px;
+    border-radius: 8px;
+    border: 1px solid #C5A46D;
+}
+
+main .container .input-box .input-body .form-control:nth-child(6){
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main .container .input-box .input-body .form-control:nth-child(6) button{
+    width: 70%;
+    background-color: #303832;
+    color:#EFE9DC;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+}
+main .container .input-box .input-foot{
+    width: 100%;
+    height:30px;
+    background-color:#303832;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main .container .input-box .input-foot p{
+    color: #C5A46D;
+}
+
+
+
+main .container .bill-box {
+    flex: 1;
+    height: 100%;
+    background-color: beige;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 0;
+    box-sizing: border-box;
+    position: relative;
+}
+
+/* Receipt container */
+main .container .bill-box #receipt-section {
+    width: 100%;
+    height: 100%;
+    background-color: #F8F5ED;
+    display: none; /* Hidden by default */
+    justify-content: center;
+    align-items: flex-start;
+    overflow-y: auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Cart container */
+main .container .bill-box #cart-section {
+    width: 100%;
+    height: 100%;
+    display: flex; /* Visible by default */
+    flex-direction: column;
+}
+
+main .container .bill-box .bill {
+    width: 100%;
+    height: 100%;
+    display: none; 
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+main .container .bill-box .cart {
+    width: 100%;
+    height: 100%;
+    background-color: beige;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+main .container .bill-box .cart .cart-head {
+    width: 100%;
+    height: 65px; /* Matches your left input header height */
+    background-color: #303832;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0; /* Prevents header from shrinking */
+}
+
+main .container .bill-box .cart .cart-head h1 {
+    color: #EFE9DC;
+    margin: 0;
+    margin-left: 20px;
+    font-size: 1.5em;
+}
+
+main .container .bill-box .cart .cart-body {
+    background-color: #F8F5ED;
+    width: 100%;
+    flex: 1;          
+    padding: 15px;
+    box-sizing: border-box;
+    overflow-y: auto;      
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Individual Product Card */
+.cart-item-card {
+    background-color: white;
+    border-radius: 14px;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #EAE3D2;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+.cart-item-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.cart-item-info h4 {
+    margin: 0;
+    font-size: 1.05em;
+    color: #303832;
+    font-family: 'Roboto', sans-serif;
+}
+
+.cart-item-info .item-price {
+    margin: 0;
+    font-size: 0.95em;
+    font-weight: bold;
+    color: #303832;
+}
+
+/* Green Quantity Pill Button */
+.qty-pill {
+    background-color: #2e7d32;
+    color: white;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    padding: 4px 8px;
+    gap: 12px;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+.qty-pill button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.1em;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qty-pill button:hover {
+    opacity: 0.8;
+}
